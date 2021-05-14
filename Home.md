@@ -43,3 +43,15 @@ Basic Setup of Unity 2018.
 * Issue where the camera wouldn’t render World Space objects correctly. 
 ### Changed
 * Added new fonts to make cards look more unique.
+
+##Version 0.2.0
+###Added
+* Wrestler Cards
+* New Wrestlers [3]
+* New Moves [6] 
+* New Basic Set
+###Fixed
+* Set not being recognised.
+* Blueprint regarding sets.
+###Changed
+* Moved to Unreal Engine 4 using their CCG Toolkit for most of the game basics
