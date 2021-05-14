@@ -44,14 +44,14 @@ Basic Setup of Unity 2018.
 ### Changed
 * Added new fonts to make cards look more unique.
 
-##Version 0.2.0
-###Added
+## Version 0.2.0
+### Added
 * Wrestler Cards
 * New Wrestlers [3]
 * New Moves [6] 
 * New Basic Set
-###Fixed
+### Fixed
 * Set not being recognised.
 * Blueprint regarding sets.
-###Changed
+### Changed
 * Moved to Unreal Engine 4 using their CCG Toolkit for most of the game basics
